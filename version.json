@@ -1,8 +1,8 @@
 {
-  "versionCode": 107,
-  "versionName": "2.96",
+  "versionCode": 108,
+  "versionName": "2.97",
   "apkUrl": "https://github.com/ruprodcoes7-crypto/player-beatmatching/releases/latest/download/player_beatmatching.apk",
-  "sha256": "d77857074e907c4f9c57cbdd05934467f3f82bb80d297c3ca83afe2e060f2a1d",
+  "sha256": "ad56d7f071e6f67294d1c4f6e38522cee6863bf87c261acec472d1a2b456ab3b",
   "apkParts": [
     "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-00.b64",
     "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-01.b64",
