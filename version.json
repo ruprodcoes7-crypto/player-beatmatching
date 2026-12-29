@@ -1,17 +1,18 @@
 {
-  "versionCode": 119,
-  "versionName": "3.08",
+  "versionCode": 120,
+  "versionName": "3.09",
+  "sha256": "4ad3f296ec470824f2dce40137fabf52e7ebe514d1aea0b068bcd184c3b4eaca",
+  "parts": [
+    "apk/part-00.b64",
+    "apk/part-01.b64",
+    "apk/part-02.b64",
+    "apk/part-03.b64",
+    "apk/part-04.b64",
+    "apk/part-05.b64",
+    "apk/part-06.b64",
+    "apk/part-07.b64",
+    "apk/part-08.b64"
+  ],
   "apkUrl": "https://github.com/ruprodcoes7-crypto/player-beatmatching/releases/latest/download/player_beatmatching.apk",
-  "sha256": "359f27d963cf7ed72825a094a85da56b8c9bcdb70c5ca1ffa6ef0fe89d66073e",
-  "apkParts": [
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-00.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-01.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-02.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-03.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-04.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-05.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-06.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-07.b64",
-    "https://raw.githubusercontent.com/ruprodcoes7-crypto/player-beatmatching/main/apk/part-08.b64"
-  ]
+  "notes": "Smart Fader suave sem pular"
 }
