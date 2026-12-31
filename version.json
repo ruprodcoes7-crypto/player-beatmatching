@@ -1,7 +1,18 @@
 {
-  "versionCode": 122,
-  "versionName": "3.11",
-  "sha256": "9964e7ab49b7506ce7ed38f823cbe72a845a63bffec8caba9d348c2c4cdef804",
+  "versionCode": 123,
+  "versionName": "3.12",
+  "sha256": "60863742197e28698b7a84c9ec7bf11437f94cf222afcc2a329063823b0128e4",
+  "apkParts": [
+    "apk/part-00.b64",
+    "apk/part-01.b64",
+    "apk/part-02.b64",
+    "apk/part-03.b64",
+    "apk/part-04.b64",
+    "apk/part-05.b64",
+    "apk/part-06.b64",
+    "apk/part-07.b64",
+    "apk/part-08.b64"
+  ],
   "parts": [
     "apk/part-00.b64",
     "apk/part-01.b64",
@@ -13,6 +24,5 @@
     "apk/part-07.b64",
     "apk/part-08.b64"
   ],
-  "apkUrl": "https://github.com/ruprodcoes7-crypto/player-beatmatching/releases/latest/download/player_beatmatching.apk",
-  "notes": "Smart Fader suave sem pular"
+  "notes": "Estabilizador de BPM no fone, pitch bend e quantize na Mesa DJ"
 }
