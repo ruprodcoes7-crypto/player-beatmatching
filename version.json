@@ -1,7 +1,7 @@
 {
   "versionCode": 123,
   "versionName": "3.12",
-  "sha256": "60863742197e28698b7a84c9ec7bf11437f94cf222afcc2a329063823b0128e4",
+  "sha256": "4e5ae849b039921a8e9235b1905895a672596d955348e33faa1e9497187168f8",
   "apkParts": [
     "apk/part-00.b64",
     "apk/part-01.b64",
@@ -24,5 +24,5 @@
     "apk/part-07.b64",
     "apk/part-08.b64"
   ],
-  "notes": "Estabilizador de BPM no fone, pitch bend e quantize na Mesa DJ"
+  "notes": "Estabilizador no fone, pitch bend, quantize e ajuste automatico de Beat Grid (republicada apos juizes)"
 }
