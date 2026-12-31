@@ -1,7 +1,7 @@
 {
-  "versionCode": 123,
-  "versionName": "3.12",
-  "sha256": "4e5ae849b039921a8e9235b1905895a672596d955348e33faa1e9497187168f8",
+  "versionCode": 124,
+  "versionName": "3.13",
+  "sha256": "4f12be535a03489afe1b54a17078a56e77362faf141b70a9052158d43f427a61",
   "apkParts": [
     "apk/part-00.b64",
     "apk/part-01.b64",
@@ -24,5 +24,5 @@
     "apk/part-07.b64",
     "apk/part-08.b64"
   ],
-  "notes": "Estabilizador no fone, pitch bend, quantize e ajuste automatico de Beat Grid (republicada apos juizes)"
+  "notes": "Ela faz sozinha: bend automatico no fone, STAB/QUANTIZE/GRID so toggle ativar/desativar, sem BEND manual/TESTAR/CUE operavel, sync so indicacao"
 }
