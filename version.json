@@ -1,7 +1,7 @@
 {
-  "versionCode": 124,
-  "versionName": "3.13",
-  "sha256": "a3fe3dd0e0b6b560897a0134ff7291f75d8e647d65591209d294e786fc818ecf",
+  "versionCode": 125,
+  "versionName": "3.14",
+  "sha256": "6daa6803cdda9ac5f92a3ca56f5e04011f353cf64215c3b0f4391cd28e582569",
   "apkParts": [
     "apk/part-00.b64",
     "apk/part-01.b64",
@@ -24,5 +24,5 @@
     "apk/part-07.b64",
     "apk/part-08.b64"
   ],
-  "notes": "Ela faz sozinha: bend automatico no fone, STAB/QUANTIZE/GRID so toggle, sem ajuste manual de batida/BPM/forca/alvo/velocidade"
+  "notes": "Achou trava acompanha: sequencial desliza as duas juntas sem erro crescer, cauda curta, resgate divergencia, BPM travado no pouso"
 }
